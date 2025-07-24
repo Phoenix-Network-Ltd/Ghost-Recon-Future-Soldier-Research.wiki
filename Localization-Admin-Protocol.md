@@ -155,3 +155,35 @@ This method does not return anything.
 
 ## Response
 This method does not return anything.
+
+# Types
+
+## TranslatedString ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+
+| Type | Name |
+|------|------|
+| string | m_localeCode |
+| string | m_translation |
+
+## LocalizedString ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+
+| Type | Name |
+|------|------|
+| string | m_localizationContext |
+| string | m_localizedStringName |
+| qlist<TranslatedString> | m_translatedStrings |
+
+## LocalizationArg ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+
+| Type | Name |
+|------|------|
+| string | m_key |
+| string | m_value |
+
+## LocalizationArgList ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+
+| Type | Name |
+|------|------|
+| string | m_localizationContext |
+| string | m_localizedStringName |
+| qlist<LocalizationArg> | m_arguments |
