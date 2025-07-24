@@ -29,7 +29,7 @@ This method does not take any parameters.
 
 | Type | Name |
 |------|------|
-| qlist<NewsHeader> | newsHeaders |
+| qlist\<NewsHeader\> | newsHeaders |
 
 # (3) GetNewsMessages
 
@@ -43,4 +43,4 @@ This method does not take any parameters.
 
 | Type | Name |
 |------|------|
-| qlist<NewsMessage> | newsMessages |
+| qlist\<NewsMessage\> | newsMessages |
