@@ -18,9 +18,22 @@ Below are listed the RMC protocols used by the game.
 | 33 | [Ubi News](Ubi-News-Protocol) |
 | 35 | [Privileges](Privileges-Protocol) |
 | 36 | [Tracking 3](Tracking-3-Protocol) |
-| 39 | [Localization](Localization-Protocol) |
+| 39 | [Localization](https://github.com/kinnay/NintendoClients/wiki/Localization-Protocol) |
 | 42 | [Game Session](Game-Session-Protocol) |
 | 47 | [Ubi Friends](Ubi-Friends-Protocol) |
 | 51 | [Title Storage](Title-Storage-Protocol) |
 | 86 | [Search Friends](Search-Friends-Protocol) |
 | 87 | [Friend Messages Extension Service](Friend-Messages-Extension-Service-Protocol) |
+|  | [](-Protocol) |
+|  | [](-Protocol) |
+|  | [](-Protocol) |
+|  | [](-Protocol) |
+|  | [](-Protocol) |
+|  | [](-Protocol) |
+|  | [](-Protocol) |
+|  | [](-Protocol) |
+|  | [](-Protocol) |
+|  | [](-Protocol) |
+|  | [](-Protocol) |
+|  | [](-Protocol) |
+|  | [](-Protocol) |
