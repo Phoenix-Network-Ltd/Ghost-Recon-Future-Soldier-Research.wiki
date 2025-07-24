@@ -24,11 +24,19 @@ Below are listed the RMC protocols used by the game.
 | 51 | [Title Storage](Title-Storage-Protocol) |
 | 86 | [Search Friends](Search-Friends-Protocol) |
 | 87 | [Friend Messages Extension Service](Friend-Messages-Extension-Service-Protocol) |
-|  | [](-Protocol) |
-|  | [](-Protocol) |
-|  | [](-Protocol) |
-|  | [](-Protocol) |
-|  | [](-Protocol) |
+| 108 | [Player Statistics](Player-Statistics-Protocol) |
+| 109 | [Rich Presence](Rich-Presence-Protocol) |
+| 110 | [Clans](Clans-Protocol) |
+| 111 | [Misc](Misc-Protocol) |
+| 112 | [IP2Location](IP2Location-Protocol) |
+| 113 | [Game Info](Game-Info-Protocol) |
+| 114 | [Contacts Extension](Contacts-Extension-Protocol) |
+| 116 | [Hermes Achievements](Hermes-Achievements-Protocol) |
+| 117 | [Social Networks](Social-Networks-Protocol) |
+| 118 | [Game Storage File Version](Game-Storage-File-Version-Protocol) |
+| 119 | [GR5 Award](GR5-Award-Protocol) |
+| 120 | [Uplay Win](Uplay-Win-Protocol) |
+| 121 | [Map List](Map-List-Protocol) |
 |  | [](-Protocol) |
 |  | [](-Protocol) |
 |  | [](-Protocol) |
