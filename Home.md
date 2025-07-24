@@ -10,16 +10,17 @@ Below are listed the RMC protocols used by the game.
 | 11 | [Secure Connection](Secure-Connection-Protocol) |
 | 14 | [Notification](Notification-Protocol) |
 | 20 | [Friends](Friends-Protocol) |
-|  | []() |
-|  | []() |
-|  | []() |
-|  | []() |
-|  | []() |
-|  | []() |
-|  | []() |
-|  | []() |
-|  | []() |
-|  | []() |
-|  | []() |
-|  | []() |
-|  | []() |
+| 21 | [Match Making](Match-Making-Protocol) |
+| 24 | [Persistent Store](Persistent-Store-Protocol) |
+| 25 | [Account Management](Account-Management-Protocol) |
+| 27 | [Message Delivery](https://github.com/kinnay/NintendoClients/wiki/Message-Delivery-Protocol) |
+| 31 | [News](News-Protocol) |
+| 33 | [Ubi News](Ubi-News-Protocol) |
+| 35 | [Privileges](Privileges-Protocol) |
+| 36 | [Tracking 3](Tracking-3-Protocol) |
+| 39 | [Localization](Localization-Protocol) |
+| 42 | [Game Session](Game-Session-Protocol) |
+| 47 | [Ubi Friends](Ubi-Friends-Protocol) |
+| 51 | [Title Storage](Title-Storage-Protocol) |
+| 86 | [Search Friends](Search-Friends-Protocol) |
+| 87 | [Friend Messages Extension Service](Friend-Messages-Extension-Service-Protocol) |
