@@ -375,3 +375,66 @@ This method does not take any parameters.
 
 ## Response
 This method does not return anything.
+
+# Types
+
+## NewsChannel ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+
+| Type | Name |
+|------|------|
+| uint32 | m_ID |
+| uint32 | m_ownerPID |
+| string | m_name |
+| string | m_description |
+| datetime | m_creationTime |
+| datetime | m_expirationTime |
+| string | m_type |
+| string | m_locale |
+| bool | m_subscribable |
+
+## NewsHeader ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+
+| Type | Name |
+|------|------|
+| uint32 | m_ID |
+| uint32 | m_recipientID |
+| uint32 | m_recipientType |
+| uint32 | m_publisherPID |
+| string | m_publisherName |
+| datetime | m_publicationTime |
+| datetime | m_displayTime |
+| datetime | m_expirationTime |
+| string | m_title |
+| string | m_link |
+
+## NewsMessage ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+Extends `NewsHeader`.
+
+| Type | Name |
+|------|------|
+| string | m_body |
+
+## NewsRecipient ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+
+| Type | Name |
+|------|------|
+| uint32 | m_recipientID |
+| uint32 | m_recipientType |
+
+## NewsFeedLink ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+
+| Type | Name |
+|------|------|
+| uint32 | m_ID |
+| uint32 | m_newsChannelID |
+| string | m_URL |
+| string | m_description |
+| datetime | m_feedUpdatedParseTime |
+| datetime | m_lastUpdatedTime |
+| datetime | m_nextRefreshTime |
+| uint32 | m_refreshElapsedTimeMilliseconds |
+| uint32 | m_refreshPeriodSeconds |
+| bool | m_refreshEnabled |
+| uint32 | m_refreshMethod |
+| datetime | m_newestMessageTime |
+| uint32 | m_messageAdded |
