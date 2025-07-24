@@ -636,3 +636,66 @@ This method does not return anything.
 | Type | Name |
 |------|------|
 | std_list<stationurl> | lstURLs |
+
+# Types
+
+## ParticipantDetails ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+
+| Type | Name |
+|------|------|
+| uint32 | m_idParticipant |
+| string | m_strName |
+| string | m_strMessage |
+
+## Gathering ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+
+| Type | Name |
+|------|------|
+| uint32 | m_idMyself |
+| uint32 | m_pidOwner |
+| uint32 | m_pidHost |
+| uint16 | m_uiMinParticipants |
+| uint16 | m_uiMaxParticipants |
+| uint32 | m_uiParticipationPolicy |
+| uint32 | m_uiPolicyArgument |
+| uint32 | m_uiFlags |
+| uint32 | m_uiState |
+| string | m_strDescription |
+
+## DynamicGathering ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+Extends `Gathering`.
+
+| Type | Name |
+|------|------|
+| buffertail | m_bufTail |
+
+## Invitation ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+
+| Type | Name |
+|------|------|
+| uint32 | m_idGathering |
+| uint32 | m_idGuest |
+| string | m_strMessage |
+
+## GatheringStats ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+
+| Type | Name |
+|------|------|
+| uint32 | m_pidParticipant |
+| uint32 | m_uiFlags |
+| std_list<float> | m_lstValues |
+
+## DeletionEntry ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+
+| Type | Name |
+|------|------|
+| uint32 | m_idGathering |
+| uint32 | m_pid |
+| uint32 | m_uiReason |
+
+## GatheringURLs ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+
+| Type | Name |
+|------|------|
+| uint32 | m_gid |
+| std_list<stationurl> | m_lstStationURLs |
