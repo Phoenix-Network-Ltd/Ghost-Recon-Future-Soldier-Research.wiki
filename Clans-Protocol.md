@@ -214,6 +214,13 @@ This method does not take any parameters.
 # (15) SetClanRoom
 
 ## Request
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
+| string | unkString |
+| uint8 | unkByte1 |
+| uint8 | unkByte2 |
+| uint8 | unkByte3 |
 
 ## Response
 | Type | Name |
@@ -223,36 +230,71 @@ This method does not take any parameters.
 # (16) DownloadClanRoomInfo
 
 ## Request
+| Type | Name |
+|------|------|
+| uint8 | unkByte1 |
+| uint8 | unkByte2 |
 
 ## Response
+| Type | Name |
+|------|------|
+| List\<[ClanRoom](#clanroom-structure)\> | clanRooms |
 
 # (17) JoinClanRoom
 
 ## Request
+| Type | Name |
+|------|------|
+| uint8 | unkByte |
 
 ## Response
+This method does not return anything.
 
 # (18) SetClanRoomState
 
 ## Request
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
+| uint8 | unkByte1 |
+| uint8 | unkByte2 |
 
 ## Response
+This method does not return anything.
 
 # (19) GetClanLeaderboard
 
 ## Request
+| Type | Name |
+|------|------|
+| uint8 | unkByte |
+| uint32 | unkUint1 |
+| uint32 | unkUint2 |
 
 ## Response
+| Type | Name |
+|------|------|
+| List\<[LeaderboardEntry](#leaderboardentry-structure)\> | leaderboard |
+| uint32 | unkUint1 |
+| uint32 | unkUint2 |
 
 # (20) SetClanProperty
 
 ## Request
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
+| List\<[ClanProperty](#clanproperty-structure)\> | props |
 
 ## Response
+This method does not return anything.
 
 # (21) RemoveClanEvent
 
 ## Request
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 ## Response
 | Type | Name |
@@ -262,6 +304,9 @@ This method does not take any parameters.
 # (22) SetClanEvent
 
 ## Request
+| Type | Name |
+|------|------|
+| [ClanEvent](clanevent-structure) | clanEvent |
 
 ## Response
 | Type | Name |
@@ -271,12 +316,25 @@ This method does not take any parameters.
 # (23) GetClanEvents
 
 ## Request
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
+| uint8 | unkByte |
+| [DateTime](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#datetime) | dateTime1 |
+| [DateTime](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#datetime) | dateTime2 |
 
 ## Response
+| Type | Name |
+|------|------|
+| List\<[ClanEvent](#clanevent-structure)\> | clanEvents |
 
 # (24) ChangeEventType
 
 ## Request
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
+| uint8 | unkByte |
 
 ## Response
 | Type | Name |
@@ -286,8 +344,19 @@ This method does not take any parameters.
 # (25) SendClanMessage
 
 ## Request
+| Type | Name |
+|------|------|
+| uint8 | unkByte1 |
+| uint32 | unkUint1 |
+| uint32 | unkUint2 |
+| uint8 | unkByte2 |
+| uint8 | unkByte3 |
+| bool | unkBool |
+| uint32 | unkUint3 |
+| string | message |
 
 ## Response
+This method does not return anything.
 
 # (26) GetClanIdAndTags
 
@@ -387,3 +456,41 @@ This method does not take any parameters.
 | [DateTime](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#datetime) | dateTime2 |
 | string | unkString |
 | uint8 | unkByte2 |
+
+## ClanRoom ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+| Type | Name |
+|------|------|
+| uint8 | unkByte1 |
+| uint8 | unkByte2 |
+| string | unkString |
+
+## LeaderboardEntry ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
+| string | unkString |
+| List\<[LeaderboardStat](#leaderboardstat-structure)\> | stats |
+
+## LeaderboardStat ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
+| uint8 | unkByte |
+
+## ClanProperty ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
+| uint8 | unkByte1 |
+| uint8 | unkByte2 |
+
+## ClanEvent ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+| Type | Name |
+|------|------|
+| uint32 | unkUint1 |
+| uint32 | unkUint2 |
+| uint32 | unkUint3 |
+| string | unkString |
+| uint8 | unkByte |
+| [DateTime](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#datetime) | dateTime1 |
+| [DateTime](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#datetime) | dateTime2 |
