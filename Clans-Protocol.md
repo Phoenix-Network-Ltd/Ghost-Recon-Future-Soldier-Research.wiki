@@ -27,8 +27,8 @@
 | 23 | [GetClanEvents](#23-getclanevents) |
 | 24 | [ChangeEventType](#24-changeeventtype) |
 | 25 | [SendClanMessage](#25-sendclanmessage) |
-| 26 | [GetClanIdAndTags](#26-getclanidandtags) |
-| 27 | [GetClanIdAndTags2](#27-getclanidandtags2) |
+| 26 | [GetClanIds](#26-getclanids) |
+| 27 | [GetClanTags](#27-getclantags) |
 | 28 | [GetClanInvitesWithNames](#28-getclaninviteswithnames) |
 | 29 | [Unknown](29-unknown)|
 | 30 | [Unknown](30-unknown)|
@@ -358,29 +358,54 @@ This method does not return anything.
 ## Response
 This method does not return anything.
 
-# (26) GetClanIdAndTags
+# (26) GetClanIds
 
 ## Request
+| Type | Name |
+|------|------|
+| List\<uint32\> | pids |
 
 ## Response
+| Type | Name |
+|------|------|
+| List\<uint32\> | clanIds |
 
-# (27) GetClanIdAndTags2
+# (27) GetClanTags
 
 ## Request
+| Type | Name |
+|------|------|
+| List\<uint32\> | pids |
 
 ## Response
+| Type | Name |
+|------|------|
+| List\<string\> | clanTags |
 
 # (28) GetClanInvitesWithNames
 
 ## Request
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 ## Response
+| Type | Name |
+|------|------|
+| List\<[NamedClanInvite](#namedclaninvite-structure)\> | invites |
+| uint32 | unkUint |
 
 # (29) Unknown
 
 ## Request
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 ## Response
+| Type | Name |
+|------|------|
+| List\<[UnknownClanType ](#unknownclantype-structure)\> | someList |
 
 # (30) Unknown
 
@@ -403,6 +428,9 @@ This method does not return anything.
 | string | unkString |
 
 ## Response
+| Type | Name |
+|------|------|
+| List\<Clan\> | clans |
 
 # (32) Unknown
 
@@ -425,6 +453,10 @@ This method does not return anything.
 | string | unkString |
 
 ## Response
+| Type | Name |
+|------|------|
+| List\<Clan\> | clans |
+
 # Types
 
 ## Clan ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
@@ -494,3 +526,18 @@ This method does not return anything.
 | uint8 | unkByte |
 | [DateTime](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#datetime) | dateTime1 |
 | [DateTime](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#datetime) | dateTime2 |
+
+## NamedClanInvite ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+| Type | Name |
+|------|------|
+| uint32 | unkUint1 |
+| uint32 | unkUint2 |
+| uint32 | unkUint3 |
+| string | name |
+| [DateTime](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#datetime) | dateTime |
+
+## UnknownClanType ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+| Type | Name |
+|------|------|
+| string | unkString |
+| [DateTime](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#datetime) | dateTime |
