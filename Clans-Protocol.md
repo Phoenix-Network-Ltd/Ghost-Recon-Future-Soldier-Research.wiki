@@ -30,96 +30,195 @@
 | 26 | [GetClanIdAndTags](#26-getclanidandtags) |
 | 27 | [GetClanIdAndTags2](#27-getclanidandtags2) |
 | 28 | [GetClanInvitesWithNames](#28-getclaninviteswithnames) |
+| 29 | [Unknown](29-unknown)|
+| 30 | [Unknown](30-unknown)|
+| 31 | [Unknown](31-unknown)|
+| 32 | [Unknown](32-unknown)|
+| 33 | [Unknown](33-unknown)|
 
 # (1) CreateClan
 
 ## Request
+| Type | Name |
+|------|------|
+| string | unkString1 |
+| string | unkString2 |
+| string | unkString3 |
 
 ## Response
+| Type | Name |
+|------|------|
+| uint32 | unkUint1 |
+| uint32 | unkUint2 |
 
 # (2) UpdateClan
 
 ## Request
+| Type | Name |
+|------|------|
+| string | unkString1 |
+| string | unkString2 |
+| uint8 | unkByte |
 
 ## Response
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 # (3) GetClanList
 
 ## Request
+| Type | Name |
+|------|------|
+| List\<uint32\> | clanIds |
 
 ## Response
+| Type | Name |
+|------|------|
+| List\<Clan\> | clans |
 
 # (4) DeleteClan
 
 ## Request
+This method does not take any parameters.
 
 ## Response
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 # (5) InviteToClan
 
 ## Request
+| Type | Name |
+|------|------|
+| uint32 | unkUint1 |
+| uint32 | unkUint2 |
 
 ## Response
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 # (6) InviteToClanWithName
 
 ## Request
+| Type | Name |
+|------|------|
+| string | unkString |
+| uint32 | unkUint |
 
 ## Response
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 # (7) RemoveClanInvite
 
 ## Request
+| Type | Name |
+|------|------|
+| uint32 | unkUint1 |
+| uint32 | unkUint2 |
 
 ## Response
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 # (8) JoinClan
 
 ## Request
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 ## Response
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 # (9) LeaveClan
 
 ## Request
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 ## Response
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 # (10) GetClanInvites
 
 ## Request
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 ## Response
+| Type | Name |
+|------|------|
+| List\<[ClanInvite](#claninvite-structure)\> | invites |
+| uint32 | unkUint |
 
 # (11) ChangeClanRole
 
 ## Request
+| Type | Name |
+|------|------|
+| uint32 | unkUint1 |
+| uint32 | unkUint2 |
 
 ## Response
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 # (12) ChangeClanRolePriv
 
 ## Request
+| Type | Name |
+|------|------|
+| uint32 | unkUint1 |
+| uint32 | unkUint2 |
 
 ## Response
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 # (13) GetCurUserClan
 
 ## Request
+This method does not take any parameters.
 
 ## Response
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 # (14) GetClanMembers
 
 ## Request
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 ## Response
+| Type | Name |
+|------|------|
+| List\<[ClanMember](#clanmember-structure)\> | clanMembers |
 
 # (15) SetClanRoom
 
 ## Request
 
 ## Response
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 # (16) DownloadClanRoomInfo
 
@@ -156,12 +255,18 @@
 ## Request
 
 ## Response
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 # (22) SetClanEvent
 
 ## Request
 
 ## Response
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 # (23) GetClanEvents
 
@@ -174,6 +279,9 @@
 ## Request
 
 ## Response
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
 
 # (25) SendClanMessage
 
@@ -199,5 +307,83 @@
 
 ## Response
 
+# (29) Unknown
+
+## Request
+
+## Response
+
+# (30) Unknown
+
+## Request
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
+| string | unkString |
+
+## Response
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
+
+# (31) Unknown
+
+## Request
+| Type | Name |
+|------|------|
+| string | unkString |
+
+## Response
+
+# (32) Unknown
+
+## Request
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
+| uint8 | unkByte |
+
+## Response
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
+
+# (33) Unknown
+
+## Request
+| Type | Name |
+|------|------|
+| string | unkString |
+
+## Response
 # Types
 
+## Clan ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+| Type | Name |
+|------|------|
+| uint32 | unkUint |
+| string | unkString1 |
+| string | unkString2 |
+| string | unkString3 |
+| uint8 | unkByte |
+| List\<uint16\> | someShorts |
+| List\<uint32\> | someUints |
+| string | unkString4 |
+
+## ClanInvite ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+| Type | Name |
+|------|------|
+| uint32 | unkUint1 |
+| uint32 | unkUint2 |
+| uint32 | unkUint3 |
+| [DateTime](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#datetime) | dateTime |
+
+## ClanMember ([Structure](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#structure))
+| Type | Name |
+|------|------|
+| uint32 | unkUint1 |
+| uint8 | unkByte1 |
+| [DateTime](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#datetime) | dateTime1 |
+| [DateTime](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#datetime) | dateTime2 |
+| string | unkString |
+| uint8 | unkByte2 |
