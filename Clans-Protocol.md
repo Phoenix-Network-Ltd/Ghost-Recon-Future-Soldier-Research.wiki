@@ -30,11 +30,11 @@
 | 26 | [GetClanIds](#26-getclanids) |
 | 27 | [GetClanTags](#27-getclantags) |
 | 28 | [GetClanInvitesWithNames](#28-getclaninviteswithnames) |
-| 29 | [Unknown](29-unknown)|
-| 30 | [Unknown](30-unknown)|
-| 31 | [Unknown](31-unknown)|
-| 32 | [Unknown](32-unknown)|
-| 33 | [Unknown](33-unknown)|
+| 29 | [Unknown](#29-unknown)|
+| 30 | [Unknown](#30-unknown)|
+| 31 | [Unknown](#31-unknown)|
+| 32 | [Unknown](#32-unknown)|
+| 33 | [Unknown](#33-unknown)|
 
 # (1) CreateClan
 
