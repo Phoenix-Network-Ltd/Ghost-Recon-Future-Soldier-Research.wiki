@@ -31,3 +31,173 @@
 | 27 | [GetClanIdAndTags2](#27-getclanidandtags2) |
 | 28 | [GetClanInvitesWithNames](#28-getclaninviteswithnames) |
 
+# (1) CreateClan
+
+## Request
+
+## Response
+
+# (2) UpdateClan
+
+## Request
+
+## Response
+
+# (3) GetClanList
+
+## Request
+
+## Response
+
+# (4) DeleteClan
+
+## Request
+
+## Response
+
+# (5) InviteToClan
+
+## Request
+
+## Response
+
+# (6) InviteToClanWithName
+
+## Request
+
+## Response
+
+# (7) RemoveClanInvite
+
+## Request
+
+## Response
+
+# (8) JoinClan
+
+## Request
+
+## Response
+
+# (9) LeaveClan
+
+## Request
+
+## Response
+
+# (10) GetClanInvites
+
+## Request
+
+## Response
+
+# (11) ChangeClanRole
+
+## Request
+
+## Response
+
+# (12) ChangeClanRolePriv
+
+## Request
+
+## Response
+
+# (13) GetCurUserClan
+
+## Request
+
+## Response
+
+# (14) GetClanMembers
+
+## Request
+
+## Response
+
+# (15) SetClanRoom
+
+## Request
+
+## Response
+
+# (16) DownloadClanRoomInfo
+
+## Request
+
+## Response
+
+# (17) JoinClanRoom
+
+## Request
+
+## Response
+
+# (18) SetClanRoomState
+
+## Request
+
+## Response
+
+# (19) GetClanLeaderboard
+
+## Request
+
+## Response
+
+# (20) SetClanProperty
+
+## Request
+
+## Response
+
+# (21) RemoveClanEvent
+
+## Request
+
+## Response
+
+# (22) SetClanEvent
+
+## Request
+
+## Response
+
+# (23) GetClanEvents
+
+## Request
+
+## Response
+
+# (24) ChangeEventType
+
+## Request
+
+## Response
+
+# (25) SendClanMessage
+
+## Request
+
+## Response
+
+# (26) GetClanIdAndTags
+
+## Request
+
+## Response
+
+# (27) GetClanIdAndTags2
+
+## Request
+
+## Response
+
+# (28) GetClanInvitesWithNames
+
+## Request
+
+## Response
+
+# Types
+
